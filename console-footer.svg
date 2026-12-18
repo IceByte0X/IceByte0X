@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 228" width="900" height="228" role="img" aria-label="IceByte0X Arcade Inventory and Underground Castle Console">
+  <defs>
+    <g id="px-coin" shape-rendering="crispEdges">
+      <rect x="5" y="1" width="6" height="1" fill="#78350f"/>
+      <rect x="4" y="2" width="1" height="1" fill="#78350f"/><rect x="11" y="2" width="1" height="1" fill="#78350f"/>
+      <rect x="3" y="3" width="1" height="10" fill="#78350f"/><rect x="12" y="3" width="1" height="10" fill="#78350f"/>
+      <rect x="4" y="13" width="1" height="1" fill="#78350f"/><rect x="11" y="13" width="1" height="1" fill="#78350f"/>
+      <rect x="5" y="14" width="6" height="1" fill="#78350f"/>
+      <rect x="5" y="2" width="6" height="12" fill="#facc15"/>
+      <rect x="4" y="3" width="8" height="10" fill="#facc15"/>
+      <rect x="10" y="3" width="2" height="10" fill="#d97706"/>
+      <rect x="7" y="4" width="2" height="8" fill="#b45309"/><rect x="7" y="4" width="1" height="7" fill="#fef08a"/>
+    </g>
+    <g id="px-mushroom" shape-rendering="crispEdges">
+      <rect x="5" y="1" width="6" height="1" fill="#450a0a"/>
+      <rect x="3" y="2" width="2" height="1" fill="#450a0a"/><rect x="11" y="2" width="2" height="1" fill="#450a0a"/>
+      <rect x="2" y="3" width="1" height="2" fill="#450a0a"/><rect x="13" y="3" width="1" height="2" fill="#450a0a"/>
+      <rect x="1" y="5" width="1" height="5" fill="#450a0a"/><rect x="14" y="5" width="1" height="5" fill="#450a0a"/>
+      <rect x="2" y="10" width="12" height="1" fill="#450a0a"/>
+      <rect x="5" y="2" width="6" height="8" fill="#ef4444"/><rect x="3" y="3" width="10" height="7" fill="#ef4444"/>
+      <rect x="2" y="5" width="12" height="5" fill="#dc2626"/>
+      <rect x="6" y="3" width="4" height="3" fill="#fffbeb"/>
+      <rect x="2" y="6" width="2" height="3" fill="#fffbeb"/><rect x="12" y="6" width="2" height="3" fill="#fffbeb"/>
+      <rect x="4" y="11" width="1" height="3" fill="#450a0a"/><rect x="11" y="11" width="1" height="3" fill="#450a0a"/>
+      <rect x="5" y="14" width="6" height="1" fill="#450a0a"/>
+      <rect x="5" y="11" width="6" height="3" fill="#fef3c7"/>
+      <rect x="6" y="11" width="1" height="2" fill="#1e1b18"/><rect x="9" y="11" width="1" height="2" fill="#1e1b18"/>
+    </g>
+  </defs>
+
+  <style>
+    .lbl { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 800; fill: #3a2c1c; letter-spacing: 0.9px; }
+    .cap { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; font-weight: 800; fill: #221910; }
+    .term { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12.5px; }
+    .twk { animation: twk 2.4s ease-in-out infinite; }
+    .twk2 { animation: twk 2.4s ease-in-out 1.1s infinite; }
+    .cur { animation: curBlink 1.05s step-end infinite; }
+    @keyframes twk { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+    @keyframes curBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <!-- Top Arcade Inventory Strip (Cream Parchment + Keycap Pills) -->
+  <rect x="4" y="8" width="892" height="82" rx="14" fill="#3a2c1c" opacity="0.18"/>
+  <rect x="4" y="4" width="892" height="82" rx="14" fill="#faf4e4" stroke="#3a2c1c" stroke-width="2.5"/>
+
+  <g transform="translate(20, 14)">
+    <use href="#px-coin" transform="scale(1.15)"/>
+    <text x="24" y="14" class="lbl">EQUIPPED ARSENAL · 常用语言与工具槽位</text>
+  </g>
+
+  <!-- Tactile Arcade Keycaps -->
+  <g transform="translate(20, 42)">
+    <!-- Row of 9 clean keycaps -->
+    <g transform="translate(0,0)"><rect y="3" width="66" height="30" rx="8" fill="#3a2c1c" opacity="0.22"/><rect width="66" height="30" rx="8" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#0ea5e9"/><text x="26" y="19" class="cap">Go</text></g>
+    <g transform="translate(76,0)"><rect y="3" width="76" height="30" rx="8" fill="#3a2c1c" opacity="0.22"/><rect width="76" height="30" rx="8" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#ea580c"/><text x="26" y="19" class="cap">Java</text></g>
+    <g transform="translate(162,0)"><rect y="3" width="88" height="30" rx="8" fill="#3a2c1c" opacity="0.22"/><rect width="88" height="30" rx="8" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#2563eb"/><text x="26" y="19" class="cap">Python</text></g>
+    <g transform="translate(260,0)"><rect y="3" width="114" height="30" rx="8" fill="#3a2c1c" opacity="0.22"/><rect width="114" height="30" rx="8" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#3b82f6"/><text x="26" y="19" class="cap">TypeScript</text></g>
+    <g transform="translate(384,0)"><rect y="3" width="62" height="30" rx="8" fill="#3a2c1c" opacity="0.22"/><rect width="62" height="30" rx="8" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#64748b"/><text x="26" y="19" class="cap">C</text></g>
+    <g transform="translate(456,0)"><rect y="3" width="112" height="30" rx="8" fill="#3a2c1c" opacity="0.22"/><rect width="112" height="30" rx="8" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#f97316"/><text x="26" y="19" class="cap">Burp Suite</text></g>
+    <g transform="translate(578,0)"><rect y="3" width="88" height="30" rx="8" fill="#3a2c1c" opacity="0.22"/><rect width="88" height="30" rx="8" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#0284c7"/><text x="26" y="19" class="cap">Docker</text></g>
+    <g transform="translate(676,0)"><rect y="3" width="80" height="30" rx="8" fill="#3a2c1c" opacity="0.22"/><rect width="80" height="30" rx="8" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#facc15"/><text x="26" y="19" class="cap">Linux</text></g>
+    <g transform="translate(766,0)"><rect y="3" width="94" height="30" rx="8" fill="#b45309" opacity="0.30"/><rect width="94" height="30" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/><circle cx="14" cy="15" r="4" fill="#16a34a"/><text x="26" y="19" class="cap" fill="#92400e">GHSA</text></g>
+  </g>
+
+  <!-- Bottom Underground Castle Dark Mode Disclosure Log (Direct homage to LLM Hub Dark Theme #0d1022 / #191f3e!) -->
+  <rect x="4" y="106" width="892" height="118" rx="14" fill="#040610" opacity="0.35"/>
+  <rect x="4" y="102" width="892" height="118" rx="14" fill="#141938" stroke="#3a2c1c" stroke-width="2.5"/>
+  <!-- Castle golden pixel stars -->
+  <rect x="812" y="118" width="5" height="5" fill="#fde047" class="twk" shape-rendering="crispEdges"/>
+  <rect x="846" y="132" width="4" height="4" fill="#fde047" class="twk2" shape-rendering="crispEdges"/>
+  <rect x="866" y="114" width="5" height="5" fill="#4ade80" class="twk" shape-rendering="crispEdges"/>
+
+  <g transform="translate(22, 118)">
+    <use href="#px-mushroom" transform="scale(1.3)"/>
+    <text x="28" y="15" class="term" font-weight="800" fill="#fde047">WORLD 1-4 · UNDERGROUND DISCLOSURE LOG</text>
+  </g>
+  <line x1="20" y1="144" x2="880" y2="144" stroke="#2d3666" stroke-width="1.2"/>
+
+  <g transform="translate(24, 168)">
+    <text class="term"><tspan fill="#4ade80" font-weight="800">▸ </tspan><tspan fill="#f8fafc">Coordinated Disclosure: </tspan><tspan fill="#a5b0d6">All findings are verified in isolated local labs and reported via GHSA / official CNAs.</tspan></text>
+    <text y="24" class="term"><tspan fill="#fbbf24" font-weight="800">▸ </tspan><tspan fill="#f8fafc">Public Advisories &amp; CVEs: </tspan><tspan fill="#a5b0d6">Unlocking here after vendor patches &amp; coordinated release...</tspan></text>
+    <rect x="652" y="13" width="8" height="14" rx="1" fill="#fde047" class="cur"/>
+  </g>
+</svg>

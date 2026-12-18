@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-label="IceByte0X Mario Kingdom Arcade Profile">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5cc8ff"/>
+      <stop offset="62%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#faf4e4"/>
+    </linearGradient>
+    <linearGradient id="goldBtn" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="4" y="4" width="892" height="272" rx="18"/>
+    </clipPath>
+
+    <!-- Exact 16x16 Crisp Pixel Sprites matching LLM Hub -->
+    <g id="px-coin" shape-rendering="crispEdges">
+      <rect x="5" y="1" width="6" height="1" fill="#78350f"/>
+      <rect x="4" y="2" width="1" height="1" fill="#78350f"/><rect x="11" y="2" width="1" height="1" fill="#78350f"/>
+      <rect x="3" y="3" width="1" height="10" fill="#78350f"/><rect x="12" y="3" width="1" height="10" fill="#78350f"/>
+      <rect x="4" y="13" width="1" height="1" fill="#78350f"/><rect x="11" y="13" width="1" height="1" fill="#78350f"/>
+      <rect x="5" y="14" width="6" height="1" fill="#78350f"/>
+      <rect x="5" y="2" width="6" height="12" fill="#facc15"/>
+      <rect x="4" y="3" width="8" height="10" fill="#facc15"/>
+      <rect x="10" y="3" width="2" height="10" fill="#d97706"/>
+      <rect x="5" y="13" width="6" height="1" fill="#d97706"/>
+      <rect x="5" y="3" width="2" height="2" fill="#fef9c3"/>
+      <rect x="7" y="4" width="2" height="8" fill="#b45309"/>
+      <rect x="7" y="4" width="1" height="7" fill="#fef08a"/>
+    </g>
+
+    <g id="px-qblock" shape-rendering="crispEdges">
+      <rect x="1" y="1" width="14" height="14" fill="#78350f"/>
+      <rect x="2" y="2" width="12" height="12" fill="#f59e0b"/>
+      <rect x="2" y="2" width="12" height="2" fill="#fde047"/>
+      <rect x="2" y="2" width="2" height="12" fill="#fbbf24"/>
+      <rect x="12" y="3" width="2" height="11" fill="#b45309"/>
+      <rect x="3" y="12" width="11" height="2" fill="#b45309"/>
+      <rect x="3" y="3" width="1" height="1" fill="#78350f"/><rect x="12" y="3" width="1" height="1" fill="#78350f"/>
+      <rect x="3" y="12" width="1" height="1" fill="#78350f"/><rect x="12" y="12" width="1" height="1" fill="#78350f"/>
+      <rect x="6" y="4" width="4" height="1" fill="#fffbeb"/>
+      <rect x="5" y="5" width="2" height="2" fill="#fffbeb"/>
+      <rect x="9" y="5" width="2" height="3" fill="#fffbeb"/>
+      <rect x="7" y="8" width="2" height="2" fill="#fffbeb"/>
+      <rect x="7" y="11" width="2" height="2" fill="#fffbeb"/>
+    </g>
+
+    <g id="px-brick" shape-rendering="crispEdges">
+      <rect x="0" y="0" width="16" height="16" fill="#431407"/>
+      <rect x="1" y="1" width="6" height="4" fill="#ea580c"/><rect x="1" y="1" width="6" height="1" fill="#fdba74"/>
+      <rect x="8" y="1" width="7" height="4" fill="#ea580c"/><rect x="8" y="1" width="7" height="1" fill="#fdba74"/>
+      <rect x="1" y="6" width="3" height="4" fill="#c2410c"/>
+      <rect x="5" y="6" width="6" height="4" fill="#ea580c"/><rect x="5" y="6" width="6" height="1" fill="#fb923c"/>
+      <rect x="12" y="6" width="3" height="4" fill="#c2410c"/>
+      <rect x="1" y="11" width="7" height="4" fill="#c2410c"/><rect x="1" y="11" width="7" height="1" fill="#fb923c"/>
+      <rect x="9" y="11" width="6" height="4" fill="#9a3412"/><rect x="9" y="11" width="6" height="1" fill="#ea580c"/>
+    </g>
+
+    <g id="px-pipe" shape-rendering="crispEdges">
+      <rect x="1" y="2" width="14" height="5" fill="#14532d"/>
+      <rect x="2" y="3" width="12" height="3" fill="#22c55e"/>
+      <rect x="3" y="3" width="3" height="3" fill="#86efac"/>
+      <rect x="11" y="3" width="3" height="3" fill="#15803d"/>
+      <rect x="2" y="7" width="12" height="8" fill="#14532d"/>
+      <rect x="3" y="7" width="10" height="7" fill="#22c55e"/>
+      <rect x="4" y="7" width="2" height="7" fill="#86efac"/>
+      <rect x="10" y="7" width="3" height="7" fill="#15803d"/>
+    </g>
+
+    <g id="px-oneup" shape-rendering="crispEdges">
+      <rect x="5" y="1" width="6" height="1" fill="#052e16"/>
+      <rect x="3" y="2" width="2" height="1" fill="#052e16"/><rect x="11" y="2" width="2" height="1" fill="#052e16"/>
+      <rect x="2" y="3" width="1" height="2" fill="#052e16"/><rect x="13" y="3" width="1" height="2" fill="#052e16"/>
+      <rect x="1" y="5" width="1" height="5" fill="#052e16"/><rect x="14" y="5" width="1" height="5" fill="#052e16"/>
+      <rect x="2" y="10" width="12" height="1" fill="#052e16"/>
+      <rect x="5" y="2" width="6" height="8" fill="#22c55e"/>
+      <rect x="3" y="3" width="10" height="7" fill="#22c55e"/>
+      <rect x="2" y="5" width="12" height="5" fill="#16a34a"/>
+      <rect x="6" y="3" width="4" height="3" fill="#f0fdf4"/>
+      <rect x="2" y="6" width="2" height="3" fill="#f0fdf4"/>
+      <rect x="12" y="6" width="2" height="3" fill="#f0fdf4"/>
+      <rect x="4" y="11" width="1" height="3" fill="#052e16"/><rect x="11" y="11" width="1" height="3" fill="#052e16"/>
+      <rect x="5" y="14" width="6" height="1" fill="#052e16"/>
+      <rect x="5" y="11" width="6" height="3" fill="#fef3c7"/>
+      <rect x="6" y="11" width="1" height="2" fill="#1e1b18"/><rect x="9" y="11" width="1" height="2" fill="#1e1b18"/>
+    </g>
+
+    <g id="px-star" shape-rendering="crispEdges">
+      <rect x="7" y="1" width="2" height="1" fill="#78350f"/>
+      <rect x="6" y="2" width="1" height="2" fill="#78350f"/><rect x="9" y="2" width="1" height="2" fill="#78350f"/>
+      <rect x="1" y="5" width="5" height="1" fill="#78350f"/><rect x="10" y="5" width="5" height="1" fill="#78350f"/>
+      <rect x="1" y="6" width="1" height="2" fill="#78350f"/><rect x="14" y="6" width="1" height="2" fill="#78350f"/>
+      <rect x="2" y="8" width="2" height="1" fill="#78350f"/><rect x="12" y="8" width="2" height="1" fill="#78350f"/>
+      <rect x="3" y="9" width="1" height="2" fill="#78350f"/><rect x="12" y="9" width="1" height="2" fill="#78350f"/>
+      <rect x="2" y="11" width="1" height="3" fill="#78350f"/><rect x="13" y="11" width="1" height="3" fill="#78350f"/>
+      <rect x="3" y="14" width="3" height="1" fill="#78350f"/><rect x="10" y="14" width="3" height="1" fill="#78350f"/>
+      <rect x="6" y="12" width="4" height="1" fill="#78350f"/>
+      <rect x="7" y="2" width="2" height="4" fill="#fde047"/>
+      <rect x="6" y="4" width="4" height="2" fill="#fde047"/>
+      <rect x="2" y="6" width="12" height="2" fill="#fde047"/>
+      <rect x="4" y="8" width="8" height="4" fill="#facc15"/>
+      <rect x="3" y="11" width="3" height="3" fill="#f59e0b"/>
+      <rect x="10" y="11" width="3" height="3" fill="#f59e0b"/>
+      <rect x="7" y="3" width="1" height="2" fill="#fef9c3"/>
+      <rect x="6" y="7" width="1" height="3" fill="#1e1b18"/><rect x="9" y="7" width="1" height="3" fill="#1e1b18"/>
+    </g>
+
+    <pattern id="brickFloor" width="24" height="24" patternUnits="userSpaceOnUse">
+      <use href="#px-brick" transform="scale(1.5)"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .hud-lbl { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 11px; font-weight: 800; fill: #3a2c1c; letter-spacing: 1px; }
+    .hud-val { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 12px; font-weight: 800; fill: #b45309; letter-spacing: 0.6px; }
+    .title { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 40px; font-weight: 900; fill: #221910; letter-spacing: 2px; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif; font-size: 14.5px; font-weight: 600; fill: #6c5b44; }
+    .pill-txt { font-family: 'SF Mono', ui-monospace, Menlo, Consolas, monospace; font-size: 11px; font-weight: 800; letter-spacing: 0.6px; }
+    .q-bounce { animation: qBounce 2.2s ease-in-out infinite; }
+    .coin-hop { animation: coinHop 2.2s ease-in-out infinite; }
+    .mush-pop { animation: mushPop 3.6s ease-in-out infinite; }
+    .star-bob { animation: starBob 2.6s ease-in-out infinite; }
+    @keyframes qBounce { 0%, 72%, 100% { transform: translateY(0px); } 82% { transform: translateY(-7px); } 90% { transform: translateY(0px); } }
+    @keyframes coinHop { 0%, 74%, 100% { transform: translateY(0px); opacity: 0; } 80% { transform: translateY(-18px); opacity: 1; } 94% { transform: translateY(-28px); opacity: 0; } }
+    @keyframes mushPop { 0%, 18%, 100% { transform: translateY(22px); } 38%, 74% { transform: translateY(0px); } 88% { transform: translateY(22px); } }
+    @keyframes starBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+  </style>
+
+  <!-- Tactile Arcade Bottom Drop Shadow -->
+  <rect x="4" y="10" width="892" height="272" rx="18" fill="#3a2c1c" opacity="0.22"/>
+
+  <g clip-path="url(#outerClip)">
+    <!-- Daylight Mario Kingdom Sky -->
+    <rect x="4" y="4" width="892" height="272" fill="url(#sky)"/>
+
+    <!-- Drifting Pixel Clouds -->
+    <g opacity="0.92">
+      <g>
+        <path d="M22 44 h48 v14 h-48 z M32 34 h28 v12 h-28 z M14 48 h64 v10 h-64 z" fill="#ffffff" shape-rendering="crispEdges"/>
+        <path d="M14 58 h64 v4 h-64 z" fill="#bae6fd" shape-rendering="crispEdges"/>
+        <animateTransform attributeName="transform" type="translate" from="-110 10" to="950 10" dur="36s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0.82">
+        <path d="M20 76 h38 v12 h-38 z M28 68 h22 v10 h-22 z M14 80 h50 v8 h-50 z" fill="#ffffff" shape-rendering="crispEdges"/>
+        <animateTransform attributeName="transform" type="translate" from="420 -8" to="1480 -8" dur="48s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0.78">
+        <path d="M20 36 h34 v10 h-34 z M28 28 h18 v10 h-18 z" fill="#ffffff" shape-rendering="crispEdges"/>
+        <animateTransform attributeName="transform" type="translate" from="-520 26" to="960 26" dur="42s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- Soft Mario Green Hills -->
+    <path d="M0 256 Q115 168 230 256 Z" fill="#4ade80" opacity="0.34"/>
+    <path d="M170 256 Q315 186 460 256 Z" fill="#22c55e" opacity="0.24"/>
+    <path d="M560 256 Q710 172 860 256 Z" fill="#4ade80" opacity="0.30"/>
+
+    <!-- Top Arcade HUD Bar -->
+    <rect x="26" y="18" width="848" height="34" rx="10" fill="#fffdf8" fill-opacity="0.92" stroke="#3a2c1c" stroke-width="2"/>
+    <rect x="26" y="51" width="848" height="3" rx="1.5" fill="#3a2c1c" opacity="0.16"/>
+
+    <g transform="translate(42, 26)">
+      <use href="#px-star" transform="scale(1.15)"/>
+      <text x="26" y="13" class="hud-lbl">PLAYER</text>
+      <text x="82" y="13" class="hud-val">ICEBYTE0X</text>
+
+      <line x1="176" y1="-2" x2="176" y2="18" stroke="#d8c7a3" stroke-width="1.5"/>
+      <g transform="translate(192, -1)">
+        <use href="#px-coin" transform="scale(1.15)"/>
+        <text x="24" y="14" class="hud-lbl">MODE</text>
+        <text x="66" y="14" class="hud-val">0DAY · CODE AUDIT</text>
+      </g>
+
+      <line x1="418" y1="-2" x2="418" y2="18" stroke="#d8c7a3" stroke-width="1.5"/>
+      <text x="436" y="13" class="hud-lbl">WORLD</text>
+      <text x="486" y="13" class="hud-val">1-1</text>
+
+      <line x1="534" y1="-2" x2="534" y2="18" stroke="#d8c7a3" stroke-width="1.5"/>
+      <rect x="552" y="-2" width="136" height="20" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+      <circle cx="564" cy="8" r="3.5" fill="#16a34a">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="574" y="12" class="pill-txt" fill="#15803d">STATUS: ACTIVE</text>
+
+      <rect x="700" y="-2" width="114" height="20" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+      <text x="757" y="12" text-anchor="middle" class="pill-txt" fill="#b45309">GHSA · CNA</text>
+    </g>
+
+    <!-- Main Center Cream Parchment Arcade Card -->
+    <rect x="44" y="78" width="664" height="162" rx="16" fill="#3a2c1c" opacity="0.18" transform="translate(0, 5)"/>
+    <rect x="44" y="78" width="664" height="162" rx="16" fill="#fffdf8" stroke="#3a2c1c" stroke-width="2.5"/>
+
+    <!-- Bouncing Golden ? Block + Popping Coin inside left of card -->
+    <g transform="translate(76, 126)">
+      <g class="coin-hop" transform="translate(14, 0)">
+        <use href="#px-coin" transform="scale(2.1)"/>
+      </g>
+      <g class="q-bounce">
+        <use href="#px-qblock" transform="scale(4.0)"/>
+      </g>
+    </g>
+
+    <!-- Title & Bio inside card -->
+    <g transform="translate(166, 114)">
+      <!-- Small Gold Tag -->
+      <rect x="0" y="-12" width="218" height="22" rx="6" fill="url(#goldBtn)" stroke="#78350f" stroke-width="1.6"/>
+      <text x="109" y="3" text-anchor="middle" class="pill-txt" fill="#2b2116">SECURITY RESEARCH CONSOLE</text>
+
+      <!-- Chunky Pixel-Style Drop Shadow Title -->
+      <text x="2" y="54" class="title" fill="#d8c7a3">IceByte0X</text>
+      <text x="0" y="51" class="title">IceByte0X</text>
+
+      <text x="2" y="80" class="sub">独立安全研究员 · 源码审计 / 访问控制 / 漏洞变体挖掘</text>
+
+      <!-- 3 Crisp Micro Pills -->
+      <g transform="translate(0, 94)">
+        <rect x="0" y="0" width="132" height="22" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+        <text x="66" y="15" text-anchor="middle" class="pill-txt" fill="#92400e">AuthN / AuthZ</text>
+
+        <rect x="142" y="0" width="136" height="22" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+        <text x="210" y="15" text-anchor="middle" class="pill-txt" fill="#991b1b">SSRF · Native</text>
+
+        <rect x="288" y="0" width="150" height="22" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+        <text x="363" y="15" text-anchor="middle" class="pill-txt" fill="#166534">Zero-Noise PoC</text>
+      </g>
+    </g>
+
+    <!-- Right Interactive Green Warp Pipe + Popping 1-UP Mushroom + Floating Star -->
+    <g transform="translate(756, 134)">
+      <!-- Popping 1-UP Mushroom behind pipe rim -->
+      <g class="mush-pop" transform="translate(17, -14)">
+        <use href="#px-oneup" transform="scale(3.1)"/>
+      </g>
+      <!-- Warp Pipe foreground -->
+      <g transform="translate(0, 30)">
+        <use href="#px-pipe" transform="scale(5.4)"/>
+      </g>
+    </g>
+    <g class="star-bob" transform="translate(812, 82)">
+      <use href="#px-star" transform="scale(2.1)"/>
+    </g>
+
+    <!-- Classic Mario Terracotta Brick Floor -->
+    <rect x="4" y="252" width="892" height="24" fill="url(#brickFloor)"/>
+    <line x1="4" y1="252" x2="896" y2="252" stroke="#3a2c1c" stroke-width="2"/>
+  </g>
+
+  <!-- Crisp Arcade Outer Frame -->
+  <rect x="4" y="4" width="892" height="272" rx="18" fill="none" stroke="#3a2c1c" stroke-width="3"/>
+</svg>
